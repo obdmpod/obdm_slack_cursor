@@ -1,0 +1,9 @@
+{
+  "name": "obdm-slack-cursor",
+  "ports": [
+    {
+      "name": "web",
+      "port": 8080
+    }
+  ]
+}
