@@ -1,5 +1,13 @@
 {
   "name": "obdm-slack-cursor",
+  "install": "python3 --version",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "python3 -m http.server 8080 --bind 0.0.0.0 --directory .",
+      "description": "Static preview server for the OBDM workspace (README, show notes, titles, copy) served on the web port 8080."
+    }
+  ],
   "ports": [
     {
       "name": "web",
